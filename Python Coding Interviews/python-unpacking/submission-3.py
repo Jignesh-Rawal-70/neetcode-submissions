@@ -1,0 +1,20 @@
+from typing import List, Tuple
+
+
+def sum_3_integers(numbers: List[int]) -> int:
+    x, y, z = numbers
+    return x + y + z
+
+
+def compute_volume(box_dimensions: Tuple[int, int, int]) -> int:
+    l, b, w = box_dimensions
+    return l*b*w
+  
+
+# do not modify below this line
+print(sum_3_integers([1, 2, 3]))
+print(sum_3_integers([4, 6, 2]))
+
+print(compute_volume((1, 2, 3)))
+print(compute_volume((3, 2, 1)))
+print(compute_volume((3, 9, 7)))
